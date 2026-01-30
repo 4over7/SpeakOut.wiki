@@ -49,6 +49,7 @@ SpeakOut 支持双模型配置（阿里云百炼语音 + 通义千问/ChatGPT）
 
 * **ASR (语音识别)**: 前往 [阿里云百炼控制台](https://bailian.console.aliyun.com/) 获取 AppKey 和 AccessToken。
 * **LLM (大模型)**: 支持兼容 OpenAI 格式的接口（如通义千问、DeepSeek、ChatGPT）。
+* **AI 智能纠错**: 📖 详见 [[AI纠错-阿里云-API-Key-获取指南]]
 
 ---
 
