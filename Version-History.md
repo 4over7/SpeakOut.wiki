@@ -1,5 +1,13 @@
 # Version History
 
+## v1.3.3 (2026-02-28)
+- 模型手动导入：下载失败时可选择本地 `.tar.bz2` 文件导入
+- 设置页未下载模型增加「导入」按钮 + GitHub 直链图标
+- 引导页下载失败增加「导入」按钮 + 「手动下载」链接
+- ModelManager 提取公共解压方法，新增 `importModel`
+- 原生层新增 `pickFile` 文件选择器
+- i18n 新增 4 个键
+
 ## v1.3.2 (2026-02-28)
 - FN 键 Toggle 模式无响应修复：macOS 26 双事件双向去重
 - Toggle keyUp 守卫防止 PTT 误停
