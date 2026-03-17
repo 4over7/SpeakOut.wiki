@@ -1,5 +1,8 @@
 # Version History
 
+## v1.5.11 (2026-03-17)
+- 云端 ASR 超时修复：stop() 改为等待 task-finished 事件（最多 4s），修复说完话偶发空结果；CoreEngine 超时从 2s 放宽到 6s
+
 ## v1.5.10 (2026-03-17)
 - 云端 ASR 修复：DashScope 模型名修正为 `paraformer-realtime-v2`，错误信息正确显示在悬浮窗
 - LLM 修复：AI 润色模型选择生效；测试按钮正确读取账户凭证
