@@ -1,5 +1,12 @@
 # Version History
 
+## v1.5.10 (2026-03-17)
+- 云端 ASR 修复：DashScope 模型名修正为 `paraformer-realtime-v2`，错误信息正确显示在悬浮窗
+- LLM 修复：AI 润色模型选择生效；测试按钮正确读取账户凭证
+- 新增：云服务账户编辑对话框"测试连接"按钮，保存前验证 LLM 可用性
+- 新增：开启闪念笔记时自动检测目录写入权限，失败时显示警告并引导授权
+- 服务商更新：修正 Groq/智谱/Gemini/火山引擎的模型 ID 和价格
+
 ## v1.5.9 (2026-03-16)
 - 修复 Left/Right 修饰键误触发：用 device-specific masks 区分左右修饰键，修复录音卡死 bug
 - 组合键热键支持：设置时自动捕获修饰键组合，如 "L.Cmd + Right Option"
