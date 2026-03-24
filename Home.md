@@ -30,4 +30,5 @@ macOS 离线优先 AI 语音输入系统。
 - [[Toggle Mode|Toggle-Mode]] — Toggle 录音模式
 - [[Settings Reorganization|Settings-Reorganization]] — 设置页分类重组
 - [[Model Import|Model-Import]] — 模型手动导入
+- [[ASR Model Comparison|ASR-Model-Comparison]] — 离线 ASR 模型对比与推荐
 - [[Version History|Version-History]] — 版本历史
