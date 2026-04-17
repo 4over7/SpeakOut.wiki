@@ -2,6 +2,14 @@
 
 macOS 离线优先 AI 语音输入系统。当前版本：**v1.7.1**
 
+## 下载
+
+- 📦 **[下载最新版 (DMG)](https://github.com/4over7/SpeakOut/releases/latest)** — GitHub Releases
+- 📋 [所有历史版本](https://github.com/4over7/SpeakOut/releases)
+- 📝 [更新日志](https://github.com/4over7/SpeakOut/blob/main/CHANGELOG.md)
+
+**系统要求**：macOS 13+ (Ventura 及以上)；首次安装后授权输入监控/辅助功能/麦克风三项权限。
+
 ## 功能概览
 
 ### 语音输入
