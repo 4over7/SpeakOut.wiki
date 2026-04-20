@@ -1,5 +1,10 @@
 # Version History
 
+## v1.7.2 (2026-04-20)
+- **长按 modifier 键瞬时断开修复**：长按 Right Option / Left Option / Shift / Command / Fn 等 modifier 作 PTT 键时，录音约 600ms 后自动断开、悬浮窗只闪一下
+  - 根因：watchdog 用的 `CGEventSourceKeyState` 对 modifier 键不可靠，连续 3 次误报为"已松开"即强制停止
+  - 修复：`check_key_pressed` 对 modifier keyCode 改用 `CGEventSourceFlagsState` + device-specific mask（NX_DEVICELALTKEYMASK 等），与 FlagsChanged handler 保持一致，能正确区分 Left/Right modifier
+
 ## v1.7.1 (2026-04-15)
 - **热键体验大改进**：修复组合键设置失败（Cmd+K 被错识别为 Left Command）；运行时精确匹配，Cmd+K 和 Option+K 独立；每个热键旁加 × 清除按钮；主页录音取消按钮
 - **按键名映射补全**：显示 "K" 而不是 "Key 40"
