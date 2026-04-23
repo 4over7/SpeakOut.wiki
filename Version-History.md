@@ -1,5 +1,12 @@
 # Version History
 
+## v1.8.2 (2026-04-23) — 修复自动安装回退到手动拖
+
+- **修复**：v1.8.1 引入的「安装并重启」在用户已手动开过 DMG 时回退到手动拖
+- **Root cause**：helper 脚本 `awk '{print $NF}'` 解析含空格的 `/Volumes/SpeakOut 1` 只取到 `"1"`，find 不到 .app
+- **新逻辑**：hdiutil -plist + grep `<string>/Volumes/...</string>` + 启动前预清理 + 详细日志（`~/Library/Logs/speakout-updater.log`）+ NSTask 输出也写日志
+- ⚠️ 老用户首次升 v1.8.2 仍可能触发 bug（修复在新版代码里），手动拖一次后下次再升级就稳了
+
 ## v1.8.1 (2026-04-23) — 设置页一键自动更新
 
 ### 自动更新
