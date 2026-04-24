@@ -1,5 +1,13 @@
 # Version History
 
+## v1.8.4 (2026-04-24) — 自动更新断点续传 + 失败展示 + 兜底链接
+
+- **断点续传**：下载中断后重试从断点继续（HTTP Range: bytes=N- + append 写入），不再每次重下 53 MB
+- **Content-Length 大小校验**：防文件截断
+- **失败时保留 partial**：下次重试可续传
+- **failed UI 升级**：pill 旁显示错误原因摘要（hover 看完整 errorMessage），额外提供「去下载页」逃生链接（一键跳转浏览器手动下载）
+- **工程**：install.sh 不再自增 build + 同步 gateway（职责归 create_styled_dmg.sh）
+
 ## v1.8.3 (2026-04-24) — 修复自动更新重复下载 + 屏幕录制权限 UX
 
 ### 修复
