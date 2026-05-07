@@ -14,7 +14,7 @@ macOS 离线优先 AI 语音输入系统。当前版本：**v1.8.5**
 
 ### 语音输入
 - **三种工作模式** — 纯离线（隐私优先）/ 智能（离线 ASR + AI 润色）/ 云端（高精度）
-- **8 款离线 ASR 模型** — SenseVoice、Paraformer、Whisper Large-v3、FireRedASR 等
+- **9 款离线 ASR 模型**（1 流式 + 8 非流式）— SenseVoice 2024/2025、Paraformer、FireRedASR v2 CTC、Whisper Turbo、Dolphin Base 等
 - **6 家云端 ASR** — 阿里云百炼、Groq、OpenAI、火山引擎、讯飞、腾讯云
 - **两种触发方式** — 按住说话（PTT）或单击切换（Toggle），可共用一个键
 - **预分段识别** — 3 秒停顿触发后台解码，减少最终等待时间
