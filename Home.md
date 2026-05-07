@@ -2,6 +2,10 @@
 
 macOS 离线优先 AI 语音输入系统。当前版本：**v1.8.5**
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/4over7/SpeakOut/main/assets/screenshots/01_main_window.png" width="640" alt="SpeakOut 主窗口" />
+</p>
+
 ## 下载
 
 - 📦 **[下载最新版 (DMG)](https://github.com/4over7/SpeakOut/releases/latest)** — GitHub Releases
