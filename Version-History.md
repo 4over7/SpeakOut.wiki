@@ -1,5 +1,21 @@
 # Version History
 
+## v1.8.6 (2026-05-11) — LLM 兜底避开豆包 lite + 文档体系
+
+### 修复
+- **LLM 默认兜底走推荐优先级，避开豆包 lite**：`selectedLlmAccountId` 失效或为空时回退到账户列表第一个（一般是火山豆包 lite）。豆包 lite 对 prompt 元评论禁令服从性差，模糊语音输入下会输出"这段文本不太清晰…仅供参考…"等多余解释段落（实测 63 字 ASR → 342 字 LLM 输出，含 280 字元评论）。新增 `pickRecommendedLlmAccount()` helper 按 [DeepSeek > Anthropic > OpenAI > 智谱 > 阿里云百炼 > Kimi > Gemini > MiniMax > 火山 > Groq > 讯飞] 顺序兜底已配 API key 的账户
+- **LLM 模糊语音输入加禁止元评论**：system prompt 第 5 条扩写：禁止任何解释/评论/建议/追问/Markdown/标签或引号包裹；含两个 few-shot 示例。跨模型通用约束
+- **Dock 图标点击恢复窗口 + 托盘 Quit 真退出**：Dock 图标点击不再无响应；托盘 Quit 真退出（此前只 hide）
+- **DeepSeek V4 默认关 thinking mode**：V4 升级后默认开 thinking 导致 LLM 调用慢一倍，关掉恢复正常性能
+- **设置 sidebar「前往账户中心配置」跳转修复**：此前点击无反应；sidebar 同步加云账户入口
+
+### 改进
+- **DeepSeek 升级到 V4 系列**：DeepSeek V4 Flash（推荐，1M 上下文）/ V4 Pro 双预设
+- **引入 AGENTS.md 文档体系（4 层结构）**：根 AGENTS + 6 个子模块 AGENTS + 5 个 ADR + 6 个反模式归档
+
+### 开发工具
+- **AX Probe Phase 0 探针**：`tools/ax_probe/` 独立 Swift menu bar app，全局 F19 dump 当前焦点 AX 上下文。Context-Aware Voice (v1.9 规划中) 的能力探测工具
+
 ## v1.8.5 (2026-05-01) — 设置页布局重排 + 权限徽标 + WAV 修复
 
 ### 改进

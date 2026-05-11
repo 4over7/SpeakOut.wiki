@@ -1,6 +1,6 @@
 # 子曰 SpeakOut
 
-macOS 离线优先 AI 语音输入系统。当前版本：**v1.8.5**
+macOS 离线优先 AI 语音输入系统。当前版本：**v1.8.6**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/4over7/SpeakOut/main/assets/screenshots/01_main_window.png" width="640" alt="SpeakOut 主窗口" />
