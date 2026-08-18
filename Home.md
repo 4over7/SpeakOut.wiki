@@ -1,6 +1,6 @@
 # 子曰 SpeakOut
 
-macOS 离线优先 AI 语音输入系统。当前版本：**v1.9.1**
+macOS 离线优先 AI 语音输入系统。当前版本：**v1.11.0**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/4over7/SpeakOut/main/assets/screenshots/01_main_window.png" width="640" alt="SpeakOut 主窗口" />
@@ -12,12 +12,12 @@ macOS 离线优先 AI 语音输入系统。当前版本：**v1.9.1**
 - 📋 [所有历史版本](https://github.com/4over7/SpeakOut/releases)
 - 📝 [更新日志](https://github.com/4over7/SpeakOut/blob/main/CHANGELOG.md)
 
-**系统要求**：macOS 13+ (Ventura 及以上)；首次安装后授权输入监控/辅助功能/麦克风三项权限。
+**系统要求**：macOS 13.4 及以上（v1.11.0 起；更早的系统请使用 [v1.10.0](https://github.com/4over7/SpeakOut/releases/tag/v1.10.0)）；首次安装后授权输入监控/辅助功能/麦克风三项权限。
 
 ## 功能概览
 
 ### 语音输入
-- **三种工作模式** — 纯离线（隐私优先）/ 智能（离线 ASR + AI 润色）/ 云端（高精度）
+- **两种工作模式** — 纯离线（隐私优先）/ 云端（高精度）；AI 润色是可叠加在任一模式上的独立开关
 - **9 款离线 ASR 模型**（1 流式 + 8 非流式）— SenseVoice 2024/2025、Paraformer、FireRedASR v2 CTC、Whisper Turbo、Dolphin Base 等
 - **6 家云端 ASR** — 阿里云百炼、Groq、OpenAI、火山引擎、讯飞、腾讯云
 - **两种触发方式** — 按住说话（PTT）或单击切换（Toggle），可共用一个键
@@ -28,8 +28,6 @@ macOS 离线优先 AI 语音输入系统。当前版本：**v1.9.1**
 - **闪念笔记** — 独立热键，语音保存为 Markdown，按天归档到自定义目录
 - **[AI 梳理](AI-Organize)** — 选中文字按快捷键，LLM 深度重组逻辑并追加在原文下一行
 - **即时翻译** — 按住说话自动翻译为目标语言
-- **纠错反馈** — 改完识别结果按反馈键，LLM 对比录音自动学入词汇表
-- **[AI 一键调试](AI-Debug)** — 截屏+语音描述 bug，一键发送到 Claude Code / Cursor
 
 ### AI 润色与 LLM
 - **12 家 LLM 服务商** — 百炼、DeepSeek、豆包、OpenAI、Claude、智谱、Kimi、MiniMax、Gemini、讯飞、Groq、Ollama 本地

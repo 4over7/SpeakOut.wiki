@@ -215,7 +215,7 @@
 
 所有离线模型都存在 **英文专有词识别差** 的问题（如 "Paraformer" → "platformer"、"SenseVoice" → "sense files"）。可通过以下方式缓解：
 
-1. **LLM 润色**（智能模式）— AI 后处理修正专有词
+1. **LLM 润色**（独立开关）— AI 后处理修正专有词
 2. **专业词汇表** — 手动添加常用专有词映射
 3. **未来方向** — 个性化 ASR 适配（[研究文档](https://github.com/4over7/SpeakOut/wiki)）
 
