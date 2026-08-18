@@ -54,6 +54,5 @@ macOS 离线优先 AI 语音输入系统。当前版本：**v1.11.0**
 - [[Model Import|Model-Import]] — 模型手动导入
 - [[ASR Model Comparison|ASR-Model-Comparison]] — 离线 ASR 模型对比与推荐
 - [[LLM Performance|LLM-Performance]] — LLM 服务商延迟对比
-- [[AI 一键调试|AI-Debug]] — 截屏+语音→AI 编程工具
 - [[Privacy Policy|Privacy-Policy]] — 隐私政策
 - [[Version History|Version-History]] — 版本历史
